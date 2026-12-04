@@ -51,7 +51,7 @@ function add(i){cart.push(items[i]);document.getElementById('count').textContent
 function renderCart(){let el=document.getElementById('cartitems');el.innerHTML=cart.length?cart.map((p,i)=>'<div class="cartline"><span>'+p.name+'<br><small>'+p.brand+'</small></span><button onclick="removeItem('+i+')" aria-label="Remove item">Remove</button></div>').join(''):'<p class="empty">Your bag is waiting for something lovely.</p>'}
 function removeItem(i){cart.splice(i,1);document.getElementById('count').textContent=cart.length;renderCart()}
 function toggleCart(){document.getElementById('drawer').classList.toggle('open');renderCart()}
-function orderWhatsApp(){if(!cart.length){alert('Your bag is empty. Add a product first.');return}let msg='Hello ÉLORIA BEAUTY, I would like to enquire about these products:\n'+cart.map(p=>'• '+p.name+' ('+p.brand+')').join('\n')+'\nPlease confirm availability and prices in Ghana cedis.';window.open('https://wa.me/?text='+encodeURIComponent(msg),'_blank')}
+function orderWhatsApp(){if(!cart.length){alert('Your bag is empty. Add a product first.');return}let msg='Hello ÉLORIA BEAUTY, I would like to enquire about these products:\n'+cart.map(p=>'• '+p.name+' ('+p.brand+')').join('\n')+'\nPlease confirm availability and prices in Ghana cedis.';window.open('https://wa.me/233501982940?text='+encodeURIComponent(msg),'_blank')}
 render();renderCart();
 </script>
 </body></html>
